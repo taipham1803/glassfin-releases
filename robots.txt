@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taipham1803.github.io/glassfin-releases/sitemap.xml
